@@ -1,0 +1,7 @@
+Environment Checklist
+
+[✓] Python version: 3.11.5
+[✓] Virtual environment (venv) active
+[✓] Django version: 5.0.7
+[✓] runserver working at http://127.0.0.1:8000/
+[✓] Git remote repository set

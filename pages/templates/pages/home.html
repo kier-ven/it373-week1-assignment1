@@ -1,0 +1,35 @@
+{% extends "pages/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h2>Welcome, Kierven Cruz Rabandaban!</h2>
+<p>This is the homepage of our Django app.</p>
+
+<hr>
+
+<section>
+    <h3>Features</h3>
+    <ul>
+        <li>Template inheritance with <code>base.html</code></li>
+        <li>Navigation between Home and About pages</li>
+        <li>Reusable layout with header, footer, and styles</li>
+    </ul>
+</section>
+
+<section>
+    <h3>About This Project</h3>
+    <p>
+        This project demonstrates Django basics such as 
+        <strong>template inheritance</strong>, <strong>views</strong>, and <strong>URL routing</strong>.
+    </p>
+</section>
+
+<section>
+    <h3>Quick Links</h3>
+    <p>
+        <a href="/about/">Learn more about me</a><br>
+        <a href="https://docs.djangoproject.com/en/stable/">Django Documentation</a>
+    </p>
+</section>
+{% endblock %}
